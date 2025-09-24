@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+}
+.contenir {
+    background-image: linear-gradient(45deg,#f38ffa,#539eee);
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+
+}
+
+.contenir-title {
+font-size: 100px;
+font-weight: bold;
+color: aliceblue;
+font-family: "Roboto", sans-serif;
+transform: translate(0px,300px);
+
+
+}
+.contenir-link {
+    display: inline-block;
+    transform: translate(0px,400px);
+    transition: 2s;
+    border-radius: 50%;
+    height: 42px;
+    width: 42px;
+}
+
+.contenir-link:hover {
+
+    transform:scale(2) translateY(200px);
+    box-shadow: 0 0 10px pink;
+}
+.My {
+    display: inline-block;
+    animation-name: Wave;
+animation-duration: 3s;
+animation-iteration-count: infinite;
+}
+.Games {
+    display: inline-block;
+    animation-name: Wave;
+animation-duration: 3s;
+animation-iteration-count: infinite;
+ animation-delay: 0.5s;  
+}
+.Hub {
+    display: inline-block;
+    animation-name: Wave;
+animation-duration: 3s;
+animation-iteration-count: infinite;
+animation-delay: 1s;
+animation-timing-function: ease-in-out;
+}
+@keyframes Wave {
+    0%{
+      transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-100px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}

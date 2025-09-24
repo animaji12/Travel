@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.Menu {
+    background-color: black;
+    height: 10vh;
+      text-align: center;
+      margin-bottom: 20px;
+}
+.menu-item {
+    color: white;
+    text-decoration: none;
+    font-size: 40px;
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 30px;
+    line-height: 10vh;
+}
+.menu-item:hover {
+    color: hotpink;
+    font-size: 50px;
+    text-decoration: underline;
+}
+.conteinir {
+    height: 90vh;
+    background-image: linear-gradient(45deg,#f38ffa,#539eee);
+}
+.conteinir-list {
+    width: fit-content;
+    list-style: none;
+    margin: auto;
+}
+.conteinir-item {
+    width: 400px;
+    height: 600px;
+    float: left;
+    margin-right: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px gray;
+    filter: brightness(0.4) opacity(0.5);
+    transition: 1s;
+}
+.conteinir-item:hover {
+    filter: none;
+    transform: scale(1.02);
+}
+.conteinir-item a {
+       display: block;
+       width: 80%;
+       background-color: coral;
+       padding: 30px 30px;
+       text-decoration: none;
+       color: white;
+       font-size: 40px;
+       text-align: center;
+       border-radius: 30px;
+       border: 1px solid white ;
+       transform: translateY(480px);
+       
+}
+.item1 {
+    background-image: url(img/Marmaris2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.item2 {
+    background-image: url(img/34788aa79c16c18530b1d98ad51b1dc1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.item3 {
+    background-image: url(img/moscow.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.item4 {
+    background-image: url(img/paris.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
